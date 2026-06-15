@@ -56,7 +56,7 @@ apexf1-ai/
 
 ## 🚀 Quick Start
 
-### Option A — Demo Mode (no downloads needed)
+### Demo Mode 
 
 ```bash
 git clone https://github.com/stakefire99/apexf1-ai.git
@@ -67,16 +67,8 @@ python data/data_loader.py
 streamlit run app.py
 ```
 
-### Option B — Real F1 Data (recommended for portfolio)
-
-1. Download **Formula 1 World Championship (1950–2024)** from Kaggle:
-   👉 https://www.kaggle.com/datasets/rohanrao/formula-1-world-championship-1950-2020
-2. Place all CSVs into `data/raw/`
-3. Run:
-```bash
-python data/data_loader.py
-streamlit run app.py
-```
+#### Live Mode
+Click On The Link:- [https://apexf1-intelligence-platform-3mh6rdmfk9pdvgrfh9rgbg.streamlit.app/](url)
 
 ---
 
@@ -131,13 +123,6 @@ streamlit run app.py
 | Kaggle — Ergast F1 Dataset | Race results, qualifying, standings, circuits (1950–2024) |
 | FastF1 | Live telemetry, lap times, tyre data (Python library) |
 | Sample Data Generator | Synthetic 2023–2024 demo data for offline/demo use |
-
----
-
-## 🌐 Live Deployment
-
-> **[Live App →](https://apexf1-ai.streamlit.app)**
-> Deployed on Streamlit Cloud.
 
 ---
 
